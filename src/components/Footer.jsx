@@ -69,7 +69,7 @@ const Footer = ({ onTestRideClick }) => {
   {socials.map((item, index) => (
     <li key={index}>
       <a
-        href={item.link}
+        href={item.url}
         target="_blank"
         rel="noopener noreferrer"
         className="w-12 h-12 rounded-full overflow-hidden flex items-center justify-center"

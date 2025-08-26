@@ -7,6 +7,7 @@ import Button from "./Button";
 import MenuSvg from "../assets/svg/MenuSvg";
 import { HamburgerMenu } from "./design/Header";
 import { useState } from "react";
+import cart from "../assets/cart.svg";
 
 const Header = ({ onTestRideClick }) => {
   const pathname = useLocation();
@@ -80,6 +81,9 @@ const Header = ({ onTestRideClick }) => {
         >
           Contact Us
         </a>
+        <button className="hidden lg:flex items-center justify-center mr-4" aria-label="Cart">
+          <img src={cart} alt="Cart" className="w-8 h-8" />
+        </button>
         <Button className="hidden lg:flex py-2 px-4" onClick={handleTestRideClick}>
           Book Test Ride
         </Button>

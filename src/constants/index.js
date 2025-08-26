@@ -1,7 +1,7 @@
-import electricBlue from "../assets/bikecolor/electric-blue.png";
-import forestGreen from "../assets/bikecolor/forest-green.png";
-import sunsetOrange from "../assets/bikecolor/sunset-orange.png";
-import midnightBlack from "../assets/bikecolor/midnight-black.png";
+import blue from "../assets/bikecolor/blue.png";
+import orange from "../assets/bikecolor/orange.png";
+import black from "../assets/bikecolor/black.png";
+import red from "../assets/bikecolor/red.png";
 
 import {
   benefitIcon1,
@@ -187,31 +187,31 @@ export const pricing = [
 export const campusRiderColors = [
   {
     id: "0",
-    name: "Electric Blue",
+    name: "Blue",
     hex: "#0066CC",
     description: "Bold and modern blue for the tech-savvy rider",
-    image: electricBlue,
+    image: blue,
   },
   {
     id: "1",
-    name: "Forest Green",
-    hex: "#2E8B57",
-    description: "Eco-friendly green reflecting sustainability",
-    image: forestGreen,
+    name: "Red",
+    hex: "#E53935",
+    description: "Dynamic red for standout style",
+    image: red,
   },
   {
     id: "2",
-    name: "Sunset Orange",
+    name: "Orange",
     hex: "#FF6B35",
     description: "Vibrant orange for the adventurous spirit",
-    image: sunsetOrange,
+    image: orange,
   },
   {
     id: "3",
-    name: "Midnight Black",
+    name: "Black",
     hex: "#1A1A1A",
     description: "Classic black for timeless elegance",
-    image: midnightBlack,
+    image: black,
   },
 ];
 
@@ -313,7 +313,7 @@ export const socials = [
     id: "2",
     title: "Instagram",
     iconUrl: instagram,
-    url: "https://www.instagram.com/govv.cycles/?igsh=MXhuMnN1Yjh2ZWpsYQ%3D%3D&utm_source=qr#",
+    url: "https://www.instagram.com/govv.cycles?igsh=MXhuMnN1Yjh2ZWpsYQ%3D%3D&utm_source=qr#",
   },
   {
     id: "3",

@@ -11,7 +11,6 @@ import Services from "./components/Services";
 import Roadmap from "./components/Roadmap";
 import AnalyticsTracker from "./components/AnalyticsTracker";
 import TestRideModal from "./components/TestRideModal";
-
 const App = () => {
   const [isTestRideModalOpen, setIsTestRideModalOpen] = useState(false);
 
